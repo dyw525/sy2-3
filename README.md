@@ -73,8 +73,11 @@ app/
 
 1. **首次启动** - 应用会请求相机和麦克风权限，请授权
 2. **拍照** - 点击左侧 "Take Photo" 按钮拍摄照片
-3. **录像** - 点击右侧 "Start Capture" 按钮开始录制，再次点击 "Stop Capture" 停止录制
-4. **预览** - 照片和视频会自动保存至系统相册
+   ![tu](https://github.com/dyw525/sy2-3/blob/main/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-05-19%20010012.png?raw=true)
+4. **录像** - 点击右侧 "Start Capture" 按钮开始录制，再次点击 "Stop Capture" 停止录制
+   ![tu](https://github.com/dyw525/sy2-3/blob/main/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-05-19%20010020.png?raw=true)
+6. **预览** - 照片和视频会自动保存至系统相册
+   ![tu](https://github.com/dyw525/sy2-3/blob/main/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-05-19%20011215.png?raw=true)
 
 ## CameraX核心组件
 
